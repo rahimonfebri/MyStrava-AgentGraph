@@ -1,0 +1,19 @@
+# Data Rahasia
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# --- SYSTEM JUNK (File Sampah OS) ---
+# Folder setting tampilan di Mac (yang kamu tanyakan tadi).
+.DS_Store
+# Cache gambar/thumbnail di Windows.
+Thumbs.db
