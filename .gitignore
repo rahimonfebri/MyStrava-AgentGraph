@@ -17,3 +17,5 @@ venv/
 .DS_Store
 # Cache gambar/thumbnail di Windows.
 Thumbs.db
+
+fix_token.py
